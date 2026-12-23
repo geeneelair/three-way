@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.3wk
+*.3w
+.DS_Store
+/result.html
+/copy.md
